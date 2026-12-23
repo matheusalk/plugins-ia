@@ -6,14 +6,12 @@ Plugins com manual e código para uma IA criar conteúdo de qualquer marca.
 |---|---|
 | [criador-de-posts](plugins/criador-de-posts/README.md) | Posts, carrosséis e stories |
 | [criador-de-sites](plugins/criador-de-sites/README.md) | Sites e landing pages |
-| [criador-de-sites](plugins/criador-de-sites/README.md) | Sites e landing pages |
 
 ## Instalar no Claude Code
 
 ```text
 /plugin marketplace add matheusalk/plugins-ia
 /plugin install criador-de-posts@plugins-ia
-/plugin install criador-de-sites@plugins-ia
 /plugin install criador-de-sites@plugins-ia
 ```
 
