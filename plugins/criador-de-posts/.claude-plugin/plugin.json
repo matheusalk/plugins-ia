@@ -1,0 +1,7 @@
+{
+  "name": "criador-de-posts",
+  "version": "1.0.0",
+  "description": "Cria posts, carrosséis e stories de qualquer marca, do prompt de imagem à montagem em camadas com luz e sombras coerentes.",
+  "author": { "name": "Matheus" },
+  "keywords": ["instagram", "carrossel", "stories", "design", "imagem", "post"]
+}
