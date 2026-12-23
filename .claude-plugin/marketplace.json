@@ -7,6 +7,11 @@
       "name": "criador-de-posts",
       "source": "./plugins/criador-de-posts",
       "description": "Cria posts, carrosséis e stories de qualquer marca: prompt de imagem, montagem em camadas, luz, sombras, efeitos e revisão."
+    },
+    {
+      "name": "criador-de-sites",
+      "source": "./plugins/criador-de-sites",
+      "description": "Cria sites e landing pages de qualquer marca: estrutura, texto, direção visual, prompts de imagem e vídeo, animação na rolagem, celular, revisão e publicação."
     }
   ]
 }

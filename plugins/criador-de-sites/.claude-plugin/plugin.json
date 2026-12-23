@@ -1,0 +1,7 @@
+{
+  "name": "criador-de-sites",
+  "version": "1.0.0",
+  "description": "Cria sites e landing pages de qualquer marca, da descoberta à publicação: estrutura, texto, direção visual, imagens, animação na rolagem, celular e revisão.",
+  "author": { "name": "Matheus" },
+  "keywords": ["site", "landing page", "animação", "scroll", "three.js", "copywriting", "design"]
+}
