@@ -1,0 +1,25 @@
+{
+  "nome": "Marca de exemplo",
+  "margem": 74,
+  "raio": 16,
+  "fontes": {
+    "titulo": { "arquivo": "arialbd.ttf", "peso": 900 },
+    "texto": { "arquivo": { "400": "arial.ttf", "700": "arialbd.ttf" }, "peso": 500 }
+  },
+  "titulo": { "maiusculas": true, "compressao": 0.92, "corpo": 92, "entrelinha": 1.06 },
+  "logo": { "arquivo": "logo.png", "arquivo_claro": "logo-claro.png", "largura": 150, "posicao": "centro", "y": 55 },
+  "temas": {
+    "claro": {
+      "fundo": "#F6F4EF", "texto": "#1B1B1F", "apoio": "#55555F", "destaque": "#B4371F",
+      "cartao": "#FFFFFF", "texto_cartao": "#1B1B1F", "destaque_cartao": "#B4371F",
+      "botao": "#B4371F", "texto_botao": "#FFFFFF",
+      "estilo_destaque": "cor", "logo": "arquivo"
+    },
+    "escuro": {
+      "fundo": "#17171C", "texto": "#FAFAFA", "apoio": "#C9C9D2", "destaque": "#FF8A66",
+      "cartao": "#FFFFFF", "texto_cartao": "#1B1B1F", "destaque_cartao": "#B4371F",
+      "botao": "#B4371F", "texto_botao": "#FFFFFF",
+      "estilo_destaque": "caixa", "caixa": "#FAFAFA", "texto_caixa": "#B4371F", "logo": "arquivo_claro"
+    }
+  }
+}
